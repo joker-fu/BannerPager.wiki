@@ -1,5 +1,5 @@
 Welcome to the [BannerPager](https://github.com/joker-fu/BannerPager) wiki!
 
-![效果图](http://114.67.156.211/github/BannerPager/gif.gif)
+![效果图](https://github.com/joker-fu/BannerPager/blob/master/app/src/main/assets/gif.gif)
 
 Here, you can know the basic usage of [BannerPager](https://github.com/joker-fu/BannerPager) and its API...
