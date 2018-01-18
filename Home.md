@@ -1,1 +1,3 @@
 Welcome to the [BannerPager](https://github.com/joker-fu/BannerPager) wiki!
+
+Here, you can know the basic usage of BannerPager and its API...
