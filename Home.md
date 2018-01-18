@@ -1,3 +1,1 @@
-## BannerPager
-
- Welcome to the BannerPager wiki!
+Welcome to the [BannerPager](https://github.com/joker-fu/BannerPager) wiki!
