@@ -1,1 +1,3 @@
-Welcome to the BannerPager wiki!
+## BannerPager
+
+ Welcome to the BannerPager wiki!
