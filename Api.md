@@ -31,4 +31,4 @@
 - ScaleTransformer 缩放效果
 
 
-点击查看[JavaDoc](https://jitpack.io/com/github/joker-fu/BannerPager/0.1.0/javadoc/)
+[点击查看JavaDoc](https://jitpack.io/com/github/joker-fu/BannerPager/0.1.0/javadoc/)
